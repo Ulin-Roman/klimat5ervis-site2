@@ -1,0 +1,19 @@
+.ks-blog .news__content h3 .ks-blog-out {
+  display: inline-block;
+  margin-inline-start: .35em;
+  font: 500 .85em/1 Arial, sans-serif;
+  color: #126ae0;
+  vertical-align: .08em;
+}
+.ks-blog .ks-archive a[aria-current="page"] {
+  font-weight: 700;
+}
+.ks-blog .pagination a {
+  text-decoration: none;
+}
+@media (max-width: 480px) {
+  .ks-blog .pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
