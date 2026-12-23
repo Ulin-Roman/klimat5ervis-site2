@@ -31,6 +31,7 @@ function sync(){
   for(const k in paths){
     const count=Object.values(state[k]).reduce((a,b)=>a+b,0);
     all('a[href="#'+paths[k]+'"] .header-actions__counter').forEach(el=>el.textContent=count);
+    if(k==='compare')$('.ks-shell-compare-link').setAttribute('aria-label','Сравнение товаров, выбрано '+count);
     if(k!=='cart') all('[data-'+k+']').forEach(el=>{
       const active=!!state[k][el.dataset[k]];
       el.setAttribute('aria-pressed',String(active));el.classList.toggle('is-active',active);

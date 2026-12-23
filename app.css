@@ -36,3 +36,8 @@ header.is-menu-open #ks-modern-menu{display:flex!important;position:absolute!imp
 header.is-menu-open #ks-modern-menu .ks-shell-utility-links{display:flex!important;flex-direction:column;gap:12px}
 header.is-menu-open #ks-header-catalog[open] .ks-catalog-panel{display:block!important;position:static!important;width:100%!important;max-height:40vh;overflow-y:auto;visibility:visible!important;opacity:1!important;transform:none!important}
 }
+.kcp .kcp-search input{flex:1 1 0;width:0;min-width:0}
+.kcp .kcp-search button.kcp-blue{white-space:nowrap;word-break:normal;overflow-wrap:normal;flex:none;width:auto;min-width:94px}
+html:root{scroll-behavior:auto!important}
+.mirror-note{font:14px/1.5 Arial,sans-serif;background:#f4f8fc;color:#455b6d;text-align:center;padding:12px 16px}
+.mirror-note a{color:#1062c5;text-decoration:underline}
